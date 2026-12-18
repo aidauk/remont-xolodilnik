@@ -93,3 +93,5 @@ footer a{color:#cfdde8}
 .fab{position:fixed;right:16px;bottom:16px;z-index:9;display:none}
 @media(max-width:900px){header nav{display:none}.lang{margin-inline-start:auto}.hero .in,.two{grid-template-columns:minmax(0,1fr)}.fridge{width:180px}.fab{display:inline-flex}header .btn.sm{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.snow{animation:none}.btn,.card{transition:none}}
+.callcard{background:#fff;color:#0d1b2a;border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;gap:14px;justify-items:start}
+.callcard p{margin:0;color:#465866}.callcard .cc-h{font-weight:800;font-size:24px;color:#0d1b2a}
